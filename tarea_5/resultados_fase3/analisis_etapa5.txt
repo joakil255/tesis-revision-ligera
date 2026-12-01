@@ -1,0 +1,34 @@
+Análisis de la Etapa 5 (generado por resumen_casos.py; fuentes: CSV de cada caso y de resultados_fase2/)
+E1 (fase 2, conectada jfm jfm_pei esc. 1; 100-1000 Hz, paso 9.09): A_max = 0.4765 a 263.64 Hz; A medio = 0.0160; signo Re(rho_eq): 236.4-245.5 (+→-); 272.7-281.8 (-→+)
+E1z (fase 2, conectada jfm jfm_pei esc. 1; 200-320 Hz, paso 2.00): A_max = 0.8860 a 262.00 Hz; A medio = 0.0475; signo Re(rho_eq): 240.0-242.0 (+→-); 278.0-280.0 (-→+)
+M3 - E1: max|dA| = 0.06814 a 890.9 Hz (A_M3 = 0.0825, A_E1 = 0.0143); dA medio = +0.00078; max|dA| fuera de ±15 Hz de ese punto = 0.005028
+Z3 - E1z: max|dA| = 0.0002531 a 260.0 Hz (A_Z3 = 0.3094, A_E1z = 0.3096); dA medio = -2.794e-05; max|dA| fuera de ±15 Hz de ese punto = 8.115e-05
+M2 - E1: max|dA| = 0.4725 a 263.6 Hz (A_M2 = 0.0040, A_E1 = 0.4765); dA medio = -0.0005928; max|dA| fuera de ±15 Hz de ese punto = 0.3405
+M1 - E1: max|dA| = 0.3699 a 263.6 Hz (A_M1 = 0.1066, A_E1 = 0.4765); dA medio = -0.006657; max|dA| fuera de ±15 Hz de ese punto = 0.2574
+M6 - M8: max|dA| = 6.994e-05 a 354.5 Hz (A_M6 = 0.6832, A_M8 = 0.6833); dA medio = -9.827e-06; max|dA| fuera de ±15 Hz de ese punto = 2.319e-05
+M9 - M10: max|dA| = 0.0001182 a 590.9 Hz (A_M9 = 0.4627, A_M10 = 0.4626); dA medio = +5.858e-05; max|dA| fuera de ±15 Hz de ese punto = 0.0001171
+M7 - M6: max|dA| = 0.2947 a 354.5 Hz (A_M7 = 0.3885, A_M6 = 0.6832); dA medio = +0.009929; max|dA| fuera de ±15 Hz de ese punto = 0.2198
+Z7 - Z6: max|dA| = 0.4923 a 358.0 Hz (A_Z7 = 0.3982, A_Z6 = 0.8905); dA medio = +0.02487; max|dA| fuera de ±15 Hz de ese punto = 0.2201
+M4 en 180-240 Hz: 181.8: A=0.0031, 190.9: A=0.0103, 200.0: A=0.0589, 209.1: A=0.0011, 218.2: A=0.0010, 227.3: A=0.0012, 236.4: A=0.0015
+M2 en 240-290 Hz: 245.5: A=0.0034, 254.5: A=0.0037, 263.6: A=0.0040, 272.7: A=0.0044, 281.8: A=0.0047
+M3 en 870-910 Hz: 872.7: A=0.0195, 881.8: A=0.0257, 890.9: A=0.0825, 900.0: A=0.0112, 909.1: A=0.0113
+M4: 4 mayores A de la rejilla: 827.3 Hz: 0.7702, 818.2 Hz: 0.1191, 836.4 Hz: 0.0599, 200.0 Hz: 0.0589; mediana de A = 0.0103
+M2: 4 mayores A de la rejilla: 890.9 Hz: 0.3549, 881.8 Hz: 0.0303, 872.7 Hz: 0.0220, 863.6 Hz: 0.0196; mediana de A = 0.0134
+M1: 4 mayores A de la rejilla: 245.5 Hz: 0.2698, 254.5 Hz: 0.2404, 272.7 Hz: 0.1682, 263.6 Hz: 0.1066; mediana de A = 0.0005
+M5: 4 mayores A de la rejilla: 636.4 Hz: 0.2000, 627.3 Hz: 0.2000, 645.5 Hz: 0.1999, 618.2 Hz: 0.1998; mediana de A = 0.1603
+M6: 4 mayores A de la rejilla: 354.5 Hz: 0.6832, 363.6 Hz: 0.4483, 345.5 Hz: 0.3055, 336.4 Hz: 0.2007; mediana de A = 0.1486
+M9: 4 mayores A de la rejilla: 645.5 Hz: 0.9183, 654.5 Hz: 0.9165, 636.4 Hz: 0.7914, 663.6 Hz: 0.7511; mediana de A = 0.2496
+E1: A medio 100-1000 Hz = 0.0160; sin los puntos a menos de 15 Hz del máximo = 0.0102; A a 100/500/1000 Hz = 0.0004/0.0109/0.0147
+M1: A medio 100-1000 Hz = 0.0093; sin los puntos a menos de 15 Hz del máximo = 0.0044; A a 100/500/1000 Hz = 0.0000/0.0005/0.0065
+M2: A medio 100-1000 Hz = 0.0154; sin los puntos a menos de 15 Hz del máximo = 0.0118; A a 100/500/1000 Hz = 0.0004/0.0146/0.0134
+M3: A medio 100-1000 Hz = 0.0168; sin los puntos a menos de 15 Hz del máximo = 0.0110; A a 100/500/1000 Hz = 0.0004/0.0109/0.0137
+M4: A medio 100-1000 Hz = 0.0190; sin los puntos a menos de 15 Hz del máximo = 0.0098; A a 100/500/1000 Hz = 0.0003/0.0096/0.0102
+M5: A medio 100-1000 Hz = 0.1357; sin los puntos a menos de 15 Hz del máximo = 0.1337; A a 100/500/1000 Hz = 0.0030/0.1782/0.1503
+M6: A medio 100-1000 Hz = 0.1331; sin los puntos a menos de 15 Hz del máximo = 0.1224; A a 100/500/1000 Hz = 0.0030/0.1421/0.1412
+M7: A medio 100-1000 Hz = 0.1430; sin los puntos a menos de 15 Hz del máximo = 0.1362; A a 100/500/1000 Hz = 0.0030/0.1553/0.1473
+M9: A medio 100-1000 Hz = 0.2360; sin los puntos a menos de 15 Hz del máximo = 0.2162; A a 100/500/1000 Hz = 0.0012/0.3045/0.2646
+Picos con eta_p = 0 según el paso de frecuencia (máximo de A dentro de la ventana del zoom fino; P2):
+  cerrada, jfm_pei, escala 1 [244-284 Hz]: M1 (paso 9.09 Hz, 5 f en la ventana): 0.2698 a 245.45 Hz | Z1 (paso 2.00 Hz, 21 f en la ventana): 0.2138 a 262.00 Hz | ZF1 (paso 0.25 Hz, 161 f en la ventana): 0.9426 a 261.00 Hz | ZG1 (paso 0.05 Hz, 21 f en la ventana): 0.9529 a 260.95 Hz
+  dead_end, jfm_pei, escala 1 [888-896 Hz]: M2 (paso 9.09 Hz, 1 f en la ventana): 0.3549 a 890.91 Hz | ZM2 (paso 2.00 Hz, 5 f en la ventana): 0.2781 a 892.00 Hz | ZF2 (paso 0.25 Hz, 33 f en la ventana): 0.4763 a 890.50 Hz | ZG2 (paso 0.05 Hz, 21 f en la ventana): 0.9328 a 890.55 Hz
+  mixta, jfm_pei, escala 1 (pico del poro ciego) [888-896 Hz]: M3 (paso 9.09 Hz, 1 f en la ventana): 0.0825 a 890.91 Hz | ZF3 (paso 0.25 Hz, 33 f en la ventana): 0.5827 a 890.75 Hz | ZG3 (paso 0.05 Hz, 21 f en la ventana): 0.7694 a 890.70 Hz
+  conectada, celda WM, wm_polimida, escala 1 [822-834 Hz]: M4 (paso 9.09 Hz, 1 f en la ventana): 0.7702 a 827.27 Hz | ZM4 (paso 2.00 Hz, 7 f en la ventana): 0.8677 a 830.00 Hz | ZF4 (paso 0.25 Hz, 49 f en la ventana): 0.8807 a 830.25 Hz

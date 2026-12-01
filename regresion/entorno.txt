@@ -1,0 +1,23 @@
+fecha: 2026-11-09T23:27:33Z
+rama: referencias-regresion @ 0e452a51df12aa3542f4bacee29bdc1f88529e56
+main: 458fa8969f963619f87e1ab7b97ca7f0533d9c80
+entorno usado en las etapas siguientes: /tmp/claude-0/mm/envs/fx_desde_yml (creado desde environment.yml)
+instalación: micromamba 2.4.0 (conda-forge/linux-64/micromamba-2.4.0-1), canal conda-forge
+nproc: 4
+cpu: Intel(R) Xeon(R) Processor @ 2.30GHz
+memoria total: 15 GB
+OMP_NUM_THREADS=<sin definir> OPENBLAS_NUM_THREADS=<sin definir> MKL_NUM_THREADS=<sin definir> (no se fijan, D4)
+paquetes resueltos: 244 (lista con md5 en regresion/entorno_explicito.txt)
+hash_entorno (sha256 de las líneas https ordenadas de entorno_explicito.txt): 9e7c0b9d730068c5575f68d69079a5a9a2d3ace6763132b4b1f208af042a4cd0
+python 3.15.2
+dolfinx 0.11.0
+petsc 3.25.6
+petsc4py 3.25.6
+gmsh 4.15.2
+numpy 2.5.4
+scipy 1.18.1
+pandas 3.1.1
+matplotlib 3.11.2
+mpi4py 4.1.2
+PETSc.ScalarType complex128
+mumps-mpi 5.8.2 gfortran_h18beee2_3 | libopenblas 0.3.34 openmp_h156ec52_2 | mpich 5.0.1 hfbb40bb_4

@@ -1,0 +1,55 @@
+33 casos -> regresion/validacion_elastica/etapa3_resumen.csv
+
+== A: losa, 100 frecuencias, malla 1.0 (con lambda y mu correctos / intercambiados)
+  EPDM      correcto |dR|=1.16e-03 |dA|=6.78e-05 | intercambiado |dR|=6.48e-02 |dA|=1.21e-01 | efecto analítico |dR|=6.49e-02 |dA|=1.21e-01
+  silicona  correcto |dR|=1.16e-03 |dA|=5.96e-05 | intercambiado |dR|=8.67e-02 |dA|=1.65e-01 | efecto analítico |dR|=8.67e-02 |dA|=1.65e-01
+  corcho    correcto |dR|=1.16e-03 |dA|=2.34e-06 | intercambiado |dR|=1.95e-02 |dA|=1.17e-02 | efecto analítico |dR|=2.06e-02 |dA|=1.17e-02
+  control rígido (R=1): |dR|=1.16e-03 |dA|=8.98e-12
+
+== Convergencia (losa, 20 frecuencias): error por factor de malla y orden observado
+  (i-a) orden entre x1.5 y x0.7 >= 2; (i-b) orden >= 2 en x1.0-x0.7 y x0.7-x0.5
+  max_dR EPDM       x1.5: 1.21e-03  x1.0: 1.16e-03  x0.7: 1.44e-04  x0.5: 1.48e-05   orden 1.5-1.0: 0.11, 1.0-0.7: 5.84, 0.7-0.5: 6.75   extremos 1.5-0.7: 2.79
+  max_dR silicona   x1.5: 1.21e-03  x1.0: 1.16e-03  x0.7: 1.44e-04  x0.5: 1.49e-05   orden 1.5-1.0: 0.11, 1.0-0.7: 5.85, 0.7-0.5: 6.75   extremos 1.5-0.7: 2.79
+  max_dR corcho     x1.5: 1.22e-03  x1.0: 1.16e-03  x0.7: 1.44e-04  x0.5: 1.49e-05   orden 1.5-1.0: 0.11, 1.0-0.7: 5.86, 0.7-0.5: 6.74   extremos 1.5-0.7: 2.80
+  max_dR rigido     x1.5: 1.22e-03  x1.0: 1.16e-03  x0.7: 1.44e-04  x0.5: 1.49e-05   orden 1.5-1.0: 0.11, 1.0-0.7: 5.85, 0.7-0.5: 6.74   extremos 1.5-0.7: 2.80
+  max_dR EPDM_inter x1.5: 6.37e-02  x1.0: 6.35e-02  x0.7: 6.36e-02  x0.5: 6.36e-02   orden 1.5-1.0: 0.01, 1.0-0.7: -0.00, 0.7-0.5: -0.00   extremos 1.5-0.7: 0.00
+  max_dA EPDM       x1.5: 1.16e-04  x1.0: 5.44e-05  x0.7: 5.45e-06  x0.5: 5.90e-07   orden 1.5-1.0: 1.87, 1.0-0.7: 6.45, 0.7-0.5: 6.61   extremos 1.5-0.7: 4.02
+  max_dA silicona   x1.5: 1.03e-04  x1.0: 4.99e-05  x0.7: 3.44e-06  x0.5: 2.89e-07   orden 1.5-1.0: 1.78, 1.0-0.7: 7.50, 0.7-0.5: 7.36   extremos 1.5-0.7: 4.46
+  max_dA corcho     x1.5: 3.09e-06  x1.0: 2.33e-06  x0.7: 1.84e-07  x0.5: 8.77e-09   orden 1.5-1.0: 0.69, 1.0-0.7: 7.12, 0.7-0.5: 9.04   extremos 1.5-0.7: 3.70
+  max_dA rigido     x1.5: 8.98e-12  x1.0: 8.98e-12  x0.7: 8.98e-12  x0.5: 8.98e-12   orden 1.5-1.0: 0.00, 1.0-0.7: -0.00, 0.7-0.5: 0.00   extremos 1.5-0.7: -0.00
+  max_dA EPDM_inter x1.5: 1.01e-01  x1.0: 1.01e-01  x0.7: 1.01e-01  x0.5: 1.01e-01   orden 1.5-1.0: -0.00, 1.0-0.7: 0.00, 0.7-0.5: 0.00   extremos 1.5-0.7: -0.00
+
+== Veredicto A (regla (i)-(iii))
+  tolerancia max_dR = 1.22e-03 (error de la malla 1.5); efecto mínimo de lambda<->mu / tolerancia = 17
+    losa_EPDM       1.16e-03 -> PASA
+    losa_EPDM_inter 6.48e-02 -> FALLA
+    losa_silicona       1.16e-03 -> PASA
+    losa_silicona_inter 8.67e-02 -> FALLA
+    losa_corcho       1.16e-03 -> PASA
+    losa_corcho_inter 1.95e-02 -> FALLA
+  tolerancia max_dA = 1.16e-04 (error de la malla 1.5); efecto mínimo de lambda<->mu / tolerancia = 100
+    losa_EPDM       6.78e-05 -> PASA
+    losa_EPDM_inter 1.21e-01 -> FALLA
+    losa_silicona       5.96e-05 -> PASA
+    losa_silicona_inter 1.65e-01 -> FALLA
+    losa_corcho       2.34e-06 -> PASA
+    losa_corcho_inter 1.17e-02 -> FALLA
+
+== Veredicto B (tolerancia 1e-09 relativa)
+  losa_EPDM            B1=3.13e-11 (PASA)  B2=3.13e-11 (PASA) cociente P_ref/P_ent 1.0000-1.0000  I_vol/I_dev=1.000  B3=5.6e-05
+  losa_EPDM_inter      B1=3.13e-11 (PASA)  B2=4.21e-01 (FALLA) cociente P_ref/P_ent 0.5789-0.5789  I_vol/I_dev=1.000  B3=5.9e-05
+  losa_silicona        B1=3.12e-11 (PASA)  B2=3.12e-11 (PASA) cociente P_ref/P_ent 1.0000-1.0000  I_vol/I_dev=1.000  B3=5.4e-05
+  losa_silicona_inter  B1=3.12e-11 (PASA)  B2=4.69e-01 (FALLA) cociente P_ref/P_ent 0.5306-0.5306  I_vol/I_dev=1.000  B3=6.4e-05
+  losa_corcho          B1=8.78e-11 (PASA)  B2=8.78e-11 (PASA) cociente P_ref/P_ent 1.0000-1.0000  I_vol/I_dev=1.000  B3=3.6e-06
+  losa_corcho_inter    B1=3.12e-11 (PASA)  B2=5.00e-01 (FALLA) cociente P_ref/P_ent 1.5000-1.5000  I_vol/I_dev=1.000  B3=1.1e-05
+  col_EPDM             B1=1.70e-10 (PASA)  B2=1.70e-10 (PASA) cociente P_ref/P_ent 1.0000-1.0000  I_vol/I_dev=0.111  B3=2.0e-06
+  col_EPDM_inter       B1=9.07e-11 (PASA)  B2=5.61e-01 (FALLA) cociente P_ref/P_ent 0.4395-1.3334  I_vol/I_dev=1.903  B3=9.4e-06
+  col_silicona         B1=1.48e-10 (PASA)  B2=1.48e-10 (PASA) cociente P_ref/P_ent 1.0000-1.0000  I_vol/I_dev=0.038  B3=7.7e-07
+  col_silicona_inter   B1=5.83e-11 (PASA)  B2=7.51e-01 (FALLA) cociente P_ref/P_ent 0.2492-1.3940  I_vol/I_dev=1.949  B3=8.7e-06
+  col_corcho           B1=9.07e-11 (PASA)  B2=9.07e-11 (PASA) cociente P_ref/P_ent 1.0000-1.0000  I_vol/I_dev=1.422  B3=1.5e-06
+  col_corcho_inter     B1=3.74e-10 (PASA)  B2=2.71e+00 (FALLA) cociente P_ref/P_ent 0.9345-3.7139  I_vol/I_dev=0.145  B3=3.2e-05
+
+== La copia de columnas (EPDM) reproduce la referencia de regresión de tarea3_rapido
+  máx |R_copia - R_referencia| = 0.00e+00 (misma rejilla: máx |df| = 0.0e+00 Hz); tolerancia de la regresión 1e-10
+
+RESULTADO: TODO COMO SE ESPERABA

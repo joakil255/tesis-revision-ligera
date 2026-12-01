@@ -1,0 +1,29 @@
+# Entorno FEniCSx con PETSc COMPLEJO para todos los scripts de tarea_1 a tarea_5.
+# Versiones y builds exactos (sin rangos), los mismos de tarea_5/resultados_fase2/auditoria/entorno.txt.
+# Crear:   micromamba create -y -p <ruta> -f environment.yml      (o: conda env create -f environment.yml)
+# OJO: este archivo fija solo las dependencias directas. Para el entorno EXACTO de las referencias (mismo hash) usar
+#        micromamba create -y -p <ruta> -f regresion/entorno_explicito.txt
+#      (el 2026-11-10, este archivo ya resolvía 6 dependencias indirectas más nuevas: bibliotecas de imagen y una fuente).
+# Lista completa y resuelta de los paquetes (con md5): regresion/entorno_explicito.txt
+name: fenicsx-complejo
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.15.2=h6e52b48_100_cp315
+  - fenics-dolfinx=0.11.0=py312h0bb1d43_1
+  - fenics-basix=0.11.0=py312h9f08889_0
+  - fenics-ffcx=0.11.0=pyh4a40500_0
+  - fenics-ufl=2026.1.0=pyhc364b38_0
+  - petsc=3.25.6=complex_h1b66200_0
+  - petsc4py=3.25.6=np2py311h5af2b71_0
+  - mumps-mpi=5.8.2=gfortran_h18beee2_3
+  - mpich=5.0.1=hfbb40bb_4
+  - mpi4py=4.1.2=py315h8c9892a_101
+  - libopenblas=0.3.34=openmp_h156ec52_2
+  - gmsh=4.15.2=h09a0abf_11
+  - python-gmsh=4.15.2=pyh694c41f_11
+  - numpy=2.5.4=py315h11958a5_0
+  - scipy=1.18.1=py315heedce22_2
+  - pandas=3.1.1=np2py315h105398f_0
+  - matplotlib=3.11.2=py315hda3ec5d_1

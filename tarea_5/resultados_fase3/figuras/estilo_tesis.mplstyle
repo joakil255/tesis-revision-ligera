@@ -1,0 +1,51 @@
+# Estilo común de las figuras de resumen de la tesis (plantilla FSCA 180).
+# Ancho de texto útil: 215.9 mm − 30 mm − 20 mm = 165.9 mm → figuras de 16.5 cm, insertadas con width=\textwidth sin reescalar.
+# La fuente se elige en comun.py (variable de entorno FIGURAS_FUENTE); aquí va solo la familia serif por defecto.
+
+font.family:         serif
+font.serif:          Times New Roman, Liberation Serif, Tinos, STIX Two Text, STIXGeneral, DejaVu Serif
+font.size:           10
+axes.labelsize:      10
+axes.titlesize:      10
+xtick.labelsize:     10
+ytick.labelsize:     10
+legend.fontsize:     9
+legend.title_fontsize: 9
+mathtext.fontset:    stix
+axes.unicode_minus:  True
+axes.formatter.use_locale: False
+
+# Líneas y paleta legible en blanco y negro: colores de luminancia distinta + estilo de línea + marcador (ver comun.SERIES)
+lines.linewidth:     1.2
+lines.markersize:    4
+axes.prop_cycle:     cycler('color', ['000000', '0072B2', 'D55E00', '009E73', '7F7F7F']) + cycler('linestyle', ['-', '--', '-.', ':', (0, (5, 1, 1, 1, 1, 1))])
+
+axes.linewidth:      0.6
+axes.grid:           True
+grid.color:          b0b0b0
+grid.linewidth:      0.4
+grid.linestyle:      :
+axes.spines.top:     True
+axes.spines.right:   True
+xtick.direction:     in
+ytick.direction:     in
+xtick.top:           True
+ytick.right:         True
+xtick.major.width:   0.6
+ytick.major.width:   0.6
+xtick.minor.width:   0.4
+ytick.minor.width:   0.4
+
+legend.frameon:      True
+legend.framealpha:   1.0
+legend.edgecolor:    808080
+legend.fancybox:     False
+
+figure.facecolor:    white
+savefig.facecolor:   white
+savefig.dpi:         300
+figure.dpi:          100
+figure.constrained_layout.use: True
+
+pdf.fonttype:        42
+ps.fonttype:         42

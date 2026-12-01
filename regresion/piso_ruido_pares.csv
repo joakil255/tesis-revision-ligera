@@ -1,0 +1,30 @@
+script,archivo,n_filas,R_abs_max_rel [-],R_abs_f [Hz],A_max_rel [-],A_f [Hz],p_abs_max_rel [-],p_abs_f [Hz],R_fase_max_abs [rad],p_fase_max_abs [rad],todas_max_rel [-],todas_columna
+tarea_3/tarea3_rapido|etapa1|etapa2_A,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,1.3334905853679162e-09,dA_por_c0(+1sigma) [-]
+tarea_3/tarea3_rapido|etapa1|etapa2_B,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,1.3334905853679162e-09,dA_por_c0(+1sigma) [-]
+tarea_3/tarea3_rapido|etapa2_A|etapa2_B,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,1.1972080052755049e-10,dA_por_c0(+1sigma) [-]
+tarea_3/tarea3_materiales|etapa1|etapa2_A,resultados_tarea3_esferas_vidrio_0.5mm.csv,100,0.0,100.0,0.0,100.0,,,0.0,,3.0136829888222384e-11,dA_por_P_0(+1sigma) [-]
+tarea_3/tarea3_materiales|etapa1|etapa2_B,resultados_tarea3_esferas_vidrio_0.5mm.csv,100,0.0,100.0,0.0,100.0,,,0.0,,3.0136829888222384e-11,dA_por_P_0(+1sigma) [-]
+tarea_3/tarea3_materiales|etapa2_A|etapa2_B,resultados_tarea3_esferas_vidrio_0.5mm.csv,100,0.0,100.0,0.0,100.0,,,0.0,,2.0771639605040754e-11,dA_por_gamma(+1sigma) [-]
+tarea_3/tarea3_vidrio|etapa1|etapa2_A,resultados_tarea3_vidrio.csv,61,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_vidrio|etapa1|etapa2_B,resultados_tarea3_vidrio.csv,61,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_vidrio|etapa2_A|etapa2_B,resultados_tarea3_vidrio.csv,61,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_4/Tarea_4|etapa1|etapa2_A,resultados_tarea3_espuma_blanda_biot.csv,100,0.0,100.0,0.0,100.0,,,0.0,,6.895066527805094e-11,dR_abs_por_P_0(+1sigma) [-]
+tarea_4/Tarea_4|etapa1|etapa2_B,resultados_tarea3_espuma_blanda_biot.csv,100,0.0,100.0,0.0,100.0,,,0.0,,6.895066527805094e-11,dR_abs_por_P_0(+1sigma) [-]
+tarea_4/Tarea_4|etapa2_A|etapa2_B,resultados_tarea3_espuma_blanda_biot.csv,100,0.0,100.0,0.0,100.0,,,0.0,,5.145073433017168e-11,dA_por_P_0(+1sigma) [-]
+tarea_4/tarea3_biot|etapa1|etapa2_A,resultados_tarea3_esferas_vidrio_resina_biot.csv,100,0.0,100.0,0.0,100.0,,,0.0,,7.233805577775163e-11,dA_por_P_0(+1sigma) [-]
+tarea_4/tarea3_biot|etapa1|etapa2_B,resultados_tarea3_esferas_vidrio_resina_biot.csv,100,0.0,100.0,0.0,100.0,,,0.0,,4.688612766568171e-11,dR_abs_por_E_s(+1sigma) [-]
+tarea_4/tarea3_biot|etapa2_A|etapa2_B,resultados_tarea3_esferas_vidrio_resina_biot.csv,100,0.0,100.0,0.0,100.0,,,0.0,,7.233805577251884e-11,dA_por_P_0(+1sigma) [-]
+tarea_5/Tarea_5|etapa1|etapa2_A,resultados_tarea5_permeo_jfm_conectada.csv,13,0.0,200.0,0.0,200.0,,,0.0,,9.100823541842096e-11,dA_por_P_0(+1sigma) [-]
+tarea_5/Tarea_5|etapa1|etapa2_B,resultados_tarea5_permeo_jfm_conectada.csv,13,0.0,200.0,0.0,200.0,,,0.0,,8.751951285331929e-11,dR_abs_por_rho0(+1sigma) [-]
+tarea_5/Tarea_5|etapa2_A|etapa2_B,resultados_tarea5_permeo_jfm_conectada.csv,13,0.0,200.0,0.0,200.0,,,0.0,,1.0951194808042016e-10,dA_por_P_0(+1sigma) [-]
+tarea_3/tarea3_err|etapa1|etapa2_A,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_err|etapa1|etapa2_B,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_err|etapa2_A|etapa2_B,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_diagnostico|etapa1|etapa2_A,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_diagnostico|etapa1|etapa2_B,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_diagnostico|etapa2_A|etapa2_B,resultados_tarea3.csv,100,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_1/tarea_1|etapa3|etapa3_B,resultados_tarea1.csv,121,,,,,0.0,100.0,,0.0,0.0,
+tarea_2/tarea_2|etapa3|etapa3_B,resultados_tarea2.csv,121,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/Tarea_3|etapa3|etapa3_B,resultados_tarea3_columnas_FSI.csv,61,0.0,100.0,0.0,100.0,,,0.0,,0.0,
+tarea_3/tarea3_materiales_EPDM|cobertura_epdm_A|cobertura_epdm_B,resultados_tarea3_EPDM.csv,100,0.0,100.0,0.0,100.0,,,0.0,,4.5225298317528933e-10,dA_por_c0(+1sigma) [-]
+tarea_3/tarea3_materiales_EPDM|cobertura_epdm_A|cobertura_epdm_C,resultados_tarea3_EPDM.csv,100,0.0,100.0,0.0,100.0,,,0.0,,4.5225298317528933e-10,dA_por_c0(+1sigma) [-]

@@ -1,0 +1,5 @@
+malla 0.6 s
+[celda3d] DOF v 172302, p 9016; reducidos 104170; Omega_f(cuarto) = 530.0 mm^3 (analítico 530.0)
+ensamblaje 11.7 s
+   f =   500.00 Hz  |K| = 1.5289e-05  err_energia = 7.0e-15
+1 frecuencia 28.8 s K (6.4998251926031916e-06-1.3838843976055707e-05j)

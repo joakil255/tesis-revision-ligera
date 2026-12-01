@@ -1,0 +1,17 @@
+# Datos de cita del repositorio (Citation File Format 1.2.0). Solo datos dados por el autor (consulta del 2026-11-22).
+# Pendiente, a propósito sin inventar:
+#   doi:  cuando exista (p. ej., si se archiva en Zenodo). No se pone el campo vacío porque el formato no lo admite.
+#   url:  la del release del tag tesis-v1.0, cuando exista.
+#   license: el repositorio no tiene licencia (todos los derechos reservados), por eso no hay campo license.
+#   date-released: es la fecha del empaquetado; ajustarla al día en que se cree el tag (ver PUBLICAR_TESIS.md §2).
+cff-version: 1.2.0
+message: "Si usas este código o sus resultados, cítalo con estos datos (versión del tag tesis-v1.0)."
+type: software
+title: "Códigos de tesis: tubo de impedancia virtual (FEniCSx)"
+authors:
+  - given-names: "Joaquín Ignacio"
+    family-names: "Tapia Maldonado"
+  - given-names: "Rodolfo"
+    family-names: "Venegas"
+version: "1.0"
+date-released: "2026-11-22"

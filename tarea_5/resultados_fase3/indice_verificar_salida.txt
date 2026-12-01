@@ -1,0 +1,378 @@
+Salida de indice_verificar.py (no editar a mano: se regenera)
+Filas: 316
+Origen: COINCIDE 313, COINCIDE_COTA_SUP 1, DISCREPA 1, SIN_ORIGEN 1
+Texto:  TEXTO_OK 316
+
+== Discrepancias y errores (no se corrigen: se consultan) ==
+T5-R51-MX91: escrita 0.083 | origen 0.0824712 | DISCREPA | TEXTO_OK (tarea_5/resultados_fase3/RESULTADOS.md l. 137)
+
+== La misma cifra en otros documentos (campo tambien) ==
+T5-R51-DE0002: 0.9543 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.9543') -> TEXTO_OK l. 8
+T5-R51-DE0002: 0.9543 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| dead_end |') -> TEXTO_OK l. 47
+T5-R51-DE0002: 0.9543 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'resuelto a 0.002 Hz: 0.9543') -> TEXTO_OK l. 160
+T5-R51-DEf: 890.558 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.9543') -> TEXTO_OK l. 8
+T5-R51-DEf: 890.558 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| dead_end |') -> TEXTO_OK l. 47
+T5-R51-DEf: 890.558 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'resuelto a 0.002 Hz: 0.9543') -> TEXTO_OK l. 160
+T5-R51-DEd1: 0.07 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.9543') -> TEXTO_OK l. 8
+T5-R51-DEd1: 0.07 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| dead_end |') -> TEXTO_OK l. 47
+T5-R51-DEd2: 2.23 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.9543') -> TEXTO_OK l. 47
+T5-R51-DEd2: 2.23 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| dead_end |') -> TEXTO_OK l. 47
+T5-R51-MX0002: 0.8821 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.8821') -> TEXTO_OK l. 8
+T5-R51-MX0002: 0.8821 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| mixta |') -> TEXTO_OK l. 48
+T5-R51-MX0002: 0.8821 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'resuelto a 0.002 Hz: 0.8821') -> TEXTO_OK l. 156
+T5-R51-MXf: 890.718 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.8821') -> TEXTO_OK l. 8
+T5-R51-MXf: 890.718 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| mixta |') -> TEXTO_OK l. 48
+T5-R51-MXf: 890.718 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'resuelto a 0.002 Hz: 0.8821') -> TEXTO_OK l. 156
+T5-R51-MXd1: 0.29 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.8821') -> TEXTO_OK l. 8
+T5-R51-MXd1: 0.29 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| mixta |') -> TEXTO_OK l. 48
+T5-R51-MXd2: 14.32 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '**0.8821') -> TEXTO_OK l. 48
+T5-R51-MXd2: 14.32 % en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla '| mixta |') -> TEXTO_OK l. 48
+T5-R51-E1: 0.9224 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla 'eta_p = 0.01 [SUPUESTO]') -> TEXTO_OK l. 10
+T5-R51-E2: 0.9268 en tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE.md (ancla 'eta_p = 0.01 [SUPUESTO]') -> TEXTO_OK l. 10
+T5-E54-5: 0.891 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'de ≥ 0.891 (cota') -> TEXTO_OK l. 232
+T5-E54-6: 0.918 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'da el mismo pico (0.918') -> TEXTO_OK l. 213
+T5-P9-1: 392.0 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '355.3 a 392.0 Hz') -> TEXTO_OK l. 268
+T5-P9-3: 2.90 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'F5 3/3 de 3.20 a 2.90') -> TEXTO_OK l. 268
+T5-P9-4: 3.20 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'F5 3/3 de 3.20 a 2.90') -> TEXTO_OK l. 268
+T5-P9-6: 1.22 en tarea_5/resultados_fase3/ESCALA.md (ancla 'pasarían de 1.34 a 1.22') -> TEXTO_OK l. 37
+AMP-1: 0.3275 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-2: 0.3279 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-3: 700 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-4: 0.7900 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-5: 522.50 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-6: 0.7279 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-7: 642.65 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-8: 0.2828 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-9: 0.0101 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '~~P4~~ **hecho**') -> TEXTO_OK l. 263
+AMP-10: 0.8806 en tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md (ancla 'Las otras bandas de la mixta') -> TEXTO_OK l. 10
+WM-1: 0.7163 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'cerrada 0.7163') -> TEXTO_OK l. 264
+WM-3: 0.9665 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'cerrada 0.7163') -> TEXTO_OK l. 264
+WM-4: 0.9242 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'cotas ≥ 0.9242') -> TEXTO_OK l. 264
+WM-4: 0.9242 en tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md (ancla 'con l_DE = 15 mm el pico pasa a 713 Hz') -> TEXTO_OK l. 83
+WM-6: 0.9776 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'cotas ≥ 0.9242') -> TEXTO_OK l. 264
+WM-6: 0.9776 en tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md (ancla 'con l_DE = 15 mm el pico pasa a 713 Hz') -> TEXTO_OK l. 83
+P7-A1: 0.006 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '\\|ΔA\\| ≤ 0.006') -> TEXTO_OK l. 266
+P7-A2: 0.13 % en tarea_5/resultados_fase3/RESULTADOS.md (ancla '\\|Δf_pico\\| ≤ 0.13 %') -> TEXTO_OK l. 266
+P7-A3: 0.004 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '\\|ΔA_pico\\| ≤ 0.004') -> TEXTO_OK l. 266
+P7-B1: 0.042 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '\\|ΔA_pico\\| = 0.042') -> TEXTO_OK l. 266
+ANI-3: 0.967 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '0.967 → 0.753') -> TEXTO_OK l. 271
+ANI-4: 0.753 en tarea_5/resultados_fase3/RESULTADOS.md (ancla '0.967 → 0.753') -> TEXTO_OK l. 271
+ANI-18: 0.6872 en tarea_5/resultados_fase3/RESULTADOS.md (ancla 'la cota sube a ≥ 0.6872') -> TEXTO_OK l. 186
+
+== Todas las filas ==
+T5-MED-1         0.0093   0.00934887  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 168
+T5-MED-2         0.0154    0.0154133  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 168
+T5-MED-3         0.0160    0.0160061  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 168
+T5-MED-4         0.0168     0.016786  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 168
+T5-MSP-1         0.0044   0.00435586  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 169
+T5-MSP-2         0.0118    0.0117932  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 169
+T5-MSP-3         0.0102    0.0102157  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 169
+T5-MSP-4         0.0110    0.0110222  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 169
+T5-MED-5          0.019    0.0190155  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 21
+T5-MED-6          0.009   0.00934887  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 21
+T5-ESC-1          0.016    0.0160061  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 29
+T5-ESC-2           0.13     0.133058  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 29
+T5-ESC-3           0.14     0.142986  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 29
+T5-ESC-4           0.24     0.236014  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 29
+T5-ESC-5           0.89     0.890549  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 31
+T5-ESC-6            358          358  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 31
+T5-ESC-7           0.92     0.918283  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 31
+T5-ESC-8            645      645.455  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 31
+T5-VAL-1        8.9e-12     8.92e-12  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 109
+T5-VAL-2         7.0e-5   6.9937e-05  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 112
+T5-VAL-3         1.2e-4  0.000118182  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 112
+T5-F5-1           0.134        0.134  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 114
+T5-F5-2          0.0134       0.0134  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 114
+T5-F5-3          0.0067       0.0067  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 114
+T5-F5-4            3.07         3.07  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 115
+T5-F5-5           0.307        0.307  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 115
+T5-F5-6           0.153        0.153  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 115
+T5-F5-7           0.036       0.0363  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 116
+T5-F2-1        2.047e-4    0.0002047  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 54
+T5-F2-2        5.887e-5    5.887e-05  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 54
+T5-F2-3        4.315e-5    4.315e-05  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 54
+T5-F2-4        4.683e-2      0.04683  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 117
+T5-F2-5        3.800e-2        0.038  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 117
+T5-R51-1          0.270     0.269825  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 135
+T5-R51-2          0.214     0.213797  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 135
+T5-R51-3          0.943     0.942615  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 135
+T5-R51-4          0.953     0.952886  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 135
+T5-R51-5         260.95       260.95  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 135
+T5-R51-6          1.1 %      1.08962  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 135
+T5-R51-DE91       0.355     0.354875  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DE2        0.278     0.278083  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DE025      0.476     0.476273  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DE005      0.933     0.932844  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DE001     0.9537     0.953651  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DE0002     0.9543      0.95429  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DEf      890.558      890.558  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DEd1      0.07 %    0.0669551  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-DEd2      2.23 %      2.23059  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 136
+T5-R51-MX91       0.083    0.0824712  DISCREPA           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MX025      0.583     0.582714  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MX005      0.769      0.76937  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MX001     0.8796     0.879577  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MX0002     0.8821     0.882106  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MXf      890.718      890.718  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MXd1      0.29 %     0.287537  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-MXd2     14.32 %      14.3243  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 137
+T5-R51-WM1        0.770     0.770152  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 138
+T5-R51-WM2        0.868     0.867745  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 138
+T5-R51-WM3        0.881     0.880724  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 138
+T5-R51-WM4       830.25       830.25  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 138
+T5-R51-WM5        1.5 %      1.49571  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 138
+T5-R51-C1         0.972     0.971646  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 134
+T5-R51-E1        0.9224     0.922399  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 142
+T5-R51-E2        0.9268     0.926837  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 142
+T5-M52-1         2.5e-4  0.000253119  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 155
+T5-M52-2          0.006   0.00629674  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 159
+T5-M52-3          0.340         0.34  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 161
+T5-M52-4         2.6e-7   2.6423e-07  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 164
+T5-F2M-1       2.315e-3     0.002315  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 19
+T5-F2M-2       1.514e-5    1.514e-05  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 19
+T5-F2M-3       1.106e-6    1.106e-06  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 19
+T5-F2E-1       4.197e-4    0.0004197  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 11
+T5-F2E-2       1.410e-4     0.000141  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 12
+T5-F2E-3       1.340e-4     0.000134  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 13
+T5-E-DE001       0.9840     0.983992  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 32
+T5-E-DE001f      889.75       889.75  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 32
+T5-E-MX001       0.9764     0.976435  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 32
+T5-E-MX001f      889.95       889.95  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 32
+T5-E-DE003       0.8317     0.831719  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 33
+T5-E-DE003f      889.80        889.8  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 33
+T5-E-MX003       0.8149     0.814879  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 33
+T5-E-MX003f      889.95       889.95  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 33
+T5-E-DE03        0.9656      0.96557  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 35
+T5-E-DE03f        888.1        888.1  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 35
+T5-E-MX03        0.9596     0.959556  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 35
+T5-E-MX03f        888.2        888.2  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 35
+T5-E-DE1         0.6032      0.60319  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 36
+T5-E-DE1f         892.2        892.2  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 36
+T5-E-MX1         0.5981     0.598064  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 36
+T5-E-MX1f         892.4        892.4  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 36
+T5-E-dif        +0.74 %     0.740066  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 32
+T5-E-rango1        0.60     0.598064  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 38
+T5-E-rango2        0.98     0.983992  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/cierre/RESULTADOS_CIERRE2.md l. 38
+T5-WM-1           0.470     0.470409  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 186
+T5-WM-2             197          197  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 186
+T5-WM-3           0.756        0.756  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 188
+T5-E54-1          0.200     0.200035  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 205
+T5-E54-2          0.136     0.135668  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 205
+T5-E54-3            8.5      8.47605  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 205
+T5-E54-4          0.000            0  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 204
+T5-E54-5          0.891     0.890549  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 209
+T5-E54-6          0.918     0.918283  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 215
+T5-E54-7          645.5      645.455  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 215
+T5-E54-8          0.236     0.236014  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 216
+T5-E54-9          0.595        0.595  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 216
+T5-E55-1          0.398     0.398212  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 232
+T5-E55-2          0.133     0.133058  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 233
+T5-E55-3          0.143     0.142986  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 233
+T5-E55-4            7 %      7.46197  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 233
+T5-E55-5          0.226     0.226262  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/RESULTADOS.md l. 236
+T5-P8-1          862.48       862.48  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 23
+T5-P8-2          198.50        198.5  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 25
+T5-P8-3          791.25       791.25  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 26
+T5-P8-4           262.4        262.4  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 25
+T5-P9-1           392.0          392  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 58
+T5-P9-2          355.27      355.272  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 58
+T5-P9-3            2.90      2.89856  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 66
+T5-P9-4            3.20      3.19858  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 66
+T5-P9-5           1.343       1.3434  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 66
+T5-P9-6            1.22      1.21739  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/diseno_p8/INFORME_P8_P9.md l. 66
+AMP-1            0.3275     0.327498  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 9
+AMP-2            0.3279     0.327904  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 9
+AMP-3               700          700  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 9
+AMP-4            0.7900     0.789997  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 10
+AMP-5            522.50        522.5  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 10
+AMP-6            0.7279     0.727911  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 10
+AMP-7            642.65       642.65  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 10
+AMP-8            0.2828     0.282778  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 10
+AMP-9            0.0101    0.0100908  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 10
+AMP-10           0.8806     0.880561  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-11           0.7237     0.723707  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-12           0.9911     0.991096  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-13           692.32       692.32  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-14           0.9419     0.941889  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-15          692.094      692.094  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-16            0.043    0.0423842  COINCIDE_COTA_SUP  TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 11
+AMP-17           0.3525     0.352484  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 13
+AMP-18         8.93e-12     8.93e-12  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/ampliacion/RESULTADOS_AMPLIACION.md l. 16
+WM-1             0.7163     0.716346  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 9
+WM-2             407.00          407  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 9
+WM-3             0.9665     0.966501  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 9
+WM-3f            955.25       955.25  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 9
+WM-4             0.9242     0.924175  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 10
+WM-5            713.032      713.032  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 10
+WM-6             0.9776     0.977607  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 10
+WM-7            713.166      713.166  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 10
+WM-8             0.7238     0.723776  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 10
+WM-9             0.8806     0.880617  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 10
+WM-10            0.3528     0.352813  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 138
+WM-11            0.2356     0.235648  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 139
+WM-12            0.0180    0.0179629  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 99
+WM-E1             0.987      0.98709  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E2             0.989     0.988543  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E3              0.60     0.603406  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E4              0.11     0.110677  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E5              0.14     0.138556  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E6            0.9985     0.998484  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E7            0.9826     0.982595  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 11
+WM-E7b           0.9994     0.999438  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/wm_cerrada/RESULTADOS_WM.md l. 125
+P7-A1             0.006   0.00594331  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 13
+P7-A2            0.13 %     0.128317  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 13
+P7-A3             0.004   0.00365527  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 13
+P7-A4                28      28.2123  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 14
+P7-A5                31      31.2792  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 14
+P7-A6                13      12.9167  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 15
+P7-A7              0.06    0.0583461  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 14
+P7-B1             0.042    0.0421849  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 16
+P7-B2             0.047    0.0469576  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 16
+P7-B3             0.022    0.0215542  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 17
+P7-B4            0.22 %     0.224375  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 17
+P7-B5             0.893      0.89279  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 73
+P7-B6             0.687     0.687408  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/p7/RESULTADOS_P7.md l. 73
+ANI-1              0.06    0.0593001  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 10
+ANI-2              0.21      0.21358  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 10
+ANI-3             0.967     0.966501  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 11
+ANI-4             0.753     0.752922  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 11
+ANI-5             0.724     0.723776  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 13
+ANI-6             0.821     0.821324  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 13
+ANI-7              0.10    0.0975472  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 13
+ANI-8            0.73 %     0.728696  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 14
+ANI-9           −1.05 %     -1.05034  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 14
+ANI-10          −1.00 %     -1.00246  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 15
+ANI-11            0.007   0.00686139  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 16
+ANI-12            0.011    0.0105039  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 17
+ANI-13            0.023    0.0227947  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 17
+ANI-14              3 %     -3.02094  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 17
+ANI-15             23 %     -23.4619  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 18
+ANI-16          +0.0006  0.000591695  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 112
+ANI-17         −0.008 %  -0.00839772  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 112
+ANI-18           0.6872     0.687225  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo/RESULTADOS_ANISO.md l. 69
+ANI2-1           0.9439     0.943922  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 126
+ANI2-2           0.9805     0.980489  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 127
+ANI2-3           0.9441     0.944065  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 128
+ANI2-4           0.9992     0.999214  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 129
+ANI2-5           0.9945     0.994528  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 130
+ANI2-6           0.9884     0.988446  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 131
+ANI2-7            0.603     0.602533  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 132
+ANI2-7b           0.986     0.985796  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 133
+ANI2-8            0.016    0.0158691  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 134
+ANI2-9           0.8879     0.887881  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 135
+ANI2-10          −0.079   -0.0786204  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 136
+ANI2-11          0.9197     0.919694  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 137
+ANI2-12           0.008   0.00846682  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 138
+ANI2-13          0.9596     0.959561  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 139
+ANI2-14            0.17     0.170465  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/anisotropo2/RESULTADOS_ANISO2.md l. 140
+FX-1             0.3726     0.372551  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 70
+FX-3             0.9992     0.999214  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 72
+FX-4             0.8215     0.821525  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 73
+FX-6             0.2144     0.214416  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 75
+FX-8             0.9490      0.94905  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 77
+FX-10            0.9858     0.985796  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 79
+FX-11            0.8464     0.846396  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 80
+FX-12            0.9246     0.924597  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 81
+FX-13            0.9669     0.966925  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 82
+FX-14            0.6089     0.608862  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 83
+FX-17            0.8716     0.871614  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 86
+FX-18            0.9776     0.977604  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 87
+FX-19            0.8307     0.830748  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 88
+FX-20            0.9291     0.929148  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 89
+FX-21            0.9606     0.960635  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 90
+FX-22            0.6025     0.602533  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 91
+FX-23            0.7069     0.706854  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 92
+FX-24            0.2455     0.245503  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 93
+FX-25            0.2851       0.2851  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 94
+FX-26            0.2342     0.234222  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 95
+FX-32            0.5564     0.556366  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 101
+FX-33            0.9987     0.998699  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 102
+FX-34            0.7495      0.74954  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 103
+FX-35            0.7552      0.75525  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 104
+FX-36            0.9339      0.93389  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 105
+FX-37            0.8989     0.898928  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 106
+FX-38            0.9925      0.99245  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 107
+FX-39            0.9922     0.992221  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 108
+FX-40            0.8538     0.853789  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 109
+FX-41            0.7717     0.771738  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 110
+FX-42            0.4388     0.438792  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 111
+FX-43            0.3827     0.382653  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 112
+FX-45            0.8214     0.821424  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 114
+FX-46            0.9876     0.987622  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 115
+FX-48            0.9469     0.946855  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 117
+FX-49            0.8162     0.816194  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 118
+FX-50            0.2009     0.200891  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 119
+FX-52            0.4067     0.406679  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 121
+FX-54            0.3259     0.325852  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 123
+FX-55            0.3262     0.326236  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 124
+FX-56            0.3259     0.325851  COINCIDE           TEXTO_OK       tarea_5/resultados_fase3/TABLA_FORMA_X.md l. 125
+T3-rapido-A  4.3181e-03   0.00431812  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 9
+T3-rapido-f       754.5      754.545  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 9
+T3-rapido-Aa 1.5901e-02    0.0159007  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 9
+T3-rapido-fa      900.0          900  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 9
+T3-rapido-cp     72.8 %      72.8432  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 9
+T3-rapido-cS      117 %      117.361  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 22
+T3-EPDM-A    5.4765e-03   0.00547646  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 10
+T3-EPDM-f         345.5      345.455  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 10
+T3-EPDM-Aa   1.8358e-02    0.0183581  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 10
+T3-EPDM-fa        972.7      972.727  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 10
+T3-EPDM-cp       70.2 %      70.1687  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 10
+T3-EPDM-cS        116 %      115.731  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 23
+T3-silicona-A 2.9487e-03   0.00294874  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 11
+T3-silicona-f      409.1      409.091  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 11
+T3-silicona-Aa 1.7630e-02    0.0176305  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 11
+T3-silicona-fa      845.5      845.455  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 11
+T3-silicona-cp     83.3 %      83.2748  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 11
+T3-silicona-cS      106 %      105.745  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 24
+T3-poliuretano_elastomero-A 4.6048e-03   0.00460476  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 12
+T3-poliuretano_elastomero-f      445.5      445.455  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 12
+T3-poliuretano_elastomero-Aa 5.5749e-03   0.00557489  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 12
+T3-poliuretano_elastomero-fa      363.6      363.636  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 12
+T3-poliuretano_elastomero-cp     17.4 %      17.4018  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 12
+T3-poliuretano_elastomero-cS      425 %        425.1  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 25
+T3-corcho-A  3.0709e-02    0.0307087  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 13
+T3-corcho-f       290.9      290.909  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 13
+T3-corcho-Aa 5.6899e-02    0.0568992  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 13
+T3-corcho-fa      800.0          800  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 13
+T3-corcho-cp       46 %      46.0297  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 13
+T3-corcho-cS      101 %      100.607  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 26
+T3-resina_epoxi-A 5.5655e-05  5.56547e-05  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 14
+T3-resina_epoxi-f     1000.0         1000  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 14
+T3-resina_epoxi-Aa 1.6114e-05  1.61137e-05  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 14
+T3-resina_epoxi-fa     1000.0         1000  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 14
+T3-resina_epoxi-cp      245 %      245.386  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 14
+T3-resina_epoxi-cS 1.02e+03 %      1018.08  COINCIDE           TEXTO_OK       resultados_regenerados/INFORME_IMPACTO.md l. 27
+VEL-A-EPDM-dR    1.16e-3    0.0011578  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 36
+VEL-A-EPDM-dA     6.8e-5   6.7843e-05  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 36
+VEL-A-EPDM-dRi    6.48e-2     0.064848  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 36
+VEL-A-EPDM-dAi    1.21e-1      0.12132  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 36
+VEL-A-silicona-dR    1.16e-3    0.0011612  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 37
+VEL-A-silicona-dA     6.0e-5   5.9617e-05  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 37
+VEL-A-silicona-dRi    8.67e-2      0.08671  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 37
+VEL-A-silicona-dAi    1.65e-1      0.16503  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 37
+VEL-A-corcho-dR    1.16e-3    0.0011634  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 38
+VEL-A-corcho-dA     2.3e-6   2.3447e-06  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 38
+VEL-A-corcho-dRi    1.95e-2     0.019519  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 38
+VEL-A-corcho-dAi    1.17e-2     0.011674  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 38
+VEL-A-rig       9.0e-12   8.9806e-12  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 39
+VEL-A-conv       1.5e-5   1.4848e-05  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 57
+VEL-A-convi     1.01e-1      0.10139  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 55
+VEL-B-losa-EPDM    3.1e-11   3.1253e-11  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 63
+VEL-B-losa-EPDM-i       0.42      0.42105  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 63
+VEL-B-losa-EPDM-c     0.5789      0.57895  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 63
+VEL-B-losa-silicona    3.1e-11   3.1229e-11  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 64
+VEL-B-losa-silicona-i       0.47      0.46939  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 64
+VEL-B-losa-silicona-c     0.5306      0.53061  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 64
+VEL-B-losa-corcho    8.8e-11   8.7825e-11  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 65
+VEL-B-losa-corcho-i       0.50          0.5  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 65
+VEL-B-losa-corcho-c     1.5000          1.5  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 65
+VEL-B-col-EPDM    1.7e-10   1.7033e-10  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 66
+VEL-B-col-EPDM-i       0.56      0.56053  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 66
+VEL-B-col-EPDM-I      0.111      0.11087  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 66
+VEL-B-col-silicona    1.5e-10   1.4757e-10  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 67
+VEL-B-col-silicona-i       0.75      0.75084  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 67
+VEL-B-col-silicona-I      0.038     0.037768  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 67
+VEL-B-col-corcho    9.1e-11   9.0727e-11  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 68
+VEL-B-col-corcho-i       2.71       2.7139  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 68
+VEL-B-col-corcho-I      1.422        1.422  COINCIDE           TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 68
+VEL-C-1              23            —  SIN_ORIGEN         TEXTO_OK       regresion/validacion_elastica/INFORME.md l. 82

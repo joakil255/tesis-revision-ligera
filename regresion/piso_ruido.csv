@@ -1,0 +1,17 @@
+script,n_corridas,piso_R_abs_rel [-],piso_R_fase [rad],piso_A_rel [-],piso_p_fondo_abs_rel [-],piso_p_fondo_fase [rad],piso_todas_columnas_rel [-],tolerancia [-]
+tarea_1/tarea_1.py,2,,,,0.0,0.0,0.0,1e-10
+tarea_2/tarea_2.py,2,0.0,0.0,0.0,,,0.0,1e-10
+tarea_3/Tarea_3.py,2,0.0,0.0,0.0,,,0.0,1e-10
+tarea_3/tarea3_diagnostico.py,3,0.0,0.0,0.0,,,0.0,1e-10
+tarea_3/tarea3_err.py,3,0.0,0.0,0.0,,,0.0,1e-10
+tarea_3/tarea3_materiales.py,3,0.0,0.0,0.0,,,3.0136829888222384e-11,1e-10
+tarea_3/tarea3_rapido.py,3,0.0,0.0,0.0,,,1.3334905853679162e-09,1e-10
+tarea_3/tarea3_vidrio.py,3,0.0,0.0,0.0,,,0.0,1e-10
+tarea_4/Tarea_4.py,3,0.0,0.0,0.0,,,6.895066527805094e-11,1e-10
+tarea_4/tarea3_biot.py,3,0.0,0.0,0.0,,,7.233805577775163e-11,1e-10
+tarea_5/Tarea_5.py,3,0.0,0.0,0.0,,,1.0951194808042016e-10,1e-10
+tarea_3/tarea3_materiales_EPDM.py,3,0.0,0.0,0.0,,,4.5225298317528933e-10,1e-10
+tarea_1/tarea_1_config.py,2,,,,0.0,0.0,0.0,1e-10
+tarea_2/tarea_2_config.py,2,0.0,0.0,0.0,,,0.0,1e-10
+tarea_3/Tarea_3_config.py,2,0.0,0.0,0.0,,,0.0,1e-10
+tarea_3/tarea3_rapido_config.py,2,0.0,0.0,0.0,,,0.0,1e-10
